@@ -31,7 +31,11 @@ _I'm italic and therefore bold, pasta!_
 1. ordered list is much more to my liking
 1. does this have an actual order?
 1. in the sourcecode, there are just one's
-1. this is really the last listentry, number 4?
+1. this is really listentry number 4? still at one here...
+1. number 5 or are we further? how should i know?
+1. now it's getting ridiculous.
+1. there are 7 ones before the listentries...
+1. seven plus one is eight!
 
 > Blockquote:
 > ...continues to block quoting.
