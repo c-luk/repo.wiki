@@ -6,6 +6,8 @@ the creation of this wiki is simply for testing purposes.
 ## how does an h2 look like?
 ### how does an h3 look like?
 #### is there an h4?
+##### a tiny h5 even?
+###### there can't be a h6, can it?
 
 **I'm bold!**
 _I'm italic, pasta!_
@@ -22,8 +24,8 @@ _I'm italic, pasta!_
 
 1. ordered list is much more to my liking
 1. does this have an actual order?
-1. in the source, there are just one's
-1. this is really the last listentry?
+1. in the sourcecode, there are just one's
+1. this is really the last listentry, number 4?
 
 > Blockquote:
 > ...continues to block quoting.
@@ -34,3 +36,5 @@ Horizontal rules!
 ***
 
 now i've tried everything in this wiki but normal text...
+
+####### a nice day to you, most likely very much disturbed reader!
