@@ -7,7 +7,7 @@ the creation of this wiki is simply for testing purposes.
 ### how does an h3 look like?
 #### is there an h4?
 ##### a tiny h5 even?
-###### there can't be a h6, can it?
+###### there can't be an h6, can it?
 
 
 **I'm bold!**
