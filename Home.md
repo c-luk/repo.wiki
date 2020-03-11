@@ -12,7 +12,7 @@ the creation of this wiki is simply for testing purposes.
 
 **I'm bold!**
 
-_I'm italic, pasta!_
+_I'm italic and therefore bold, pasta!_
 
 
 `code goes here:`
