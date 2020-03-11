@@ -9,11 +9,14 @@ the creation of this wiki is simply for testing purposes.
 ##### a tiny h5 even?
 ###### there can't be a h6, can it?
 
+
 **I'm bold!**
+
 _I'm italic, pasta!_
 
-`code goes here:
-10 goto hell
+
+`code goes here:\n
+10 goto hell\n
 20 goto 10`
 
 * unordered list
@@ -37,4 +40,4 @@ Horizontal rules!
 
 now i've tried everything in this wiki but normal text...
 
-####### a nice day to you, most likely very much disturbed reader!
+####### a wonderful day to you, most likely very much disturbed reader! (there is no h7).
