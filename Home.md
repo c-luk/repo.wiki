@@ -15,9 +15,9 @@ the creation of this wiki is simply for testing purposes.
 _I'm italic, pasta!_
 
 
-`code goes here:\n
-10 goto hell\n
-20 goto 10`
+`code goes here:`
+`10 goto hell`
+`20 goto 10`
 
 * unordered list
 * chaotic
